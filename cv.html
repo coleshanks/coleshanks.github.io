@@ -166,6 +166,8 @@
                     page-break-inside: avoid;
                 }
                 .cv-entry:first-of-type { border-top: none !important; }
+                /* keep a sidebar heading with its lines (the h2's break-after alone doesn't hold past the hr) */
+                .cv-sidebar section { break-inside: avoid; page-break-inside: avoid; }
                 .cv-entry-head { font-size: 10.5pt !important; }
                 .cv-entry-head .cv-role { font-weight: 700 !important; }
                 .cv-meta { margin: 1pt 0 3pt !important; }
@@ -206,8 +208,11 @@
                 <p class="cv-summary">
                     <a href="https://engineering.ubc.ca/programs/undergraduate/electrical-engineering" target="_blank" class="cv-link-white">Electrical engineering</a> graduate (<a href="https://www.ubc.ca" target="_blank" class="cv-link-white">UBC</a>, with distinction) living in Japan. Background in embedded
                     systems and digital hardware: firmware in C, FPGA design in Verilog, hardware testing at
+                    Maxim Integrated. Now building a 3D game in C++ that is live on the web and a Japanese
+                    dictionary tool in Rust. Native English, working Japanese
+                    <!-- Skywave hidden for now; restore this wording with the Skywave entry below:
                     Maxim Integrated. Now building a wearable radio receiver, a 3D game in C++ that is live
-                    on the web, and a Japanese dictionary tool in Rust. Native English, working Japanese
+                    on the web, and a Japanese dictionary tool in Rust. Native English, working Japanese -->
                     (JLPT N3). Looking for an embedded, robotics or software role in Tokyo.
                 </p>
                 <p class="cv-contact">
@@ -308,6 +313,7 @@
                             </ul>
                         </div>
 
+                        <!-- Skywave hidden for now (still early); uncomment to restore
                         <div class="cv-entry">
                             <div class="cv-entry-head">
                                 <span class="cv-role">Skywave</span>
@@ -320,6 +326,7 @@
                                 <li>Designed around RTL-SDR receivers, a Raspberry Pi 5 and two Raspberry Pi Picos that will run Rust.</li>
                             </ul>
                         </div>
+                        -->
 
                         <div class="cv-entry">
                             <div class="cv-entry-head">
